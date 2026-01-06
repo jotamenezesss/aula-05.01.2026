@@ -1,0 +1,15 @@
+section{
+    width: 100vw;
+    display: flex;
+}
+
+#div2 a{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-decoration: none;
+    color: black;
+}
+
+#div2{ 
+    margin-left: 15vw;
+    padding-top: 25px;
+}
